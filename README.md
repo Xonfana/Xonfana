@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hi, I'm Giovana!!  <img src="https://i.pinimg.com/originals/e3/1d/56/e31d56362db71a5df2f258231071ace9.gif" width="150" />
+
+
 
 <h3 align="left">Connect with me:</h3>
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between">
